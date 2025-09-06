@@ -1,0 +1,371 @@
+.main{
+    position: relative;
+}
+
+.main img{
+    position: absolute;
+    top: 22px;
+    left: 40%;
+    width: 280px;
+    height: 50px;
+    
+}
+
+.logo{
+    color: rgb(166, 169, 171);
+}
+.container{
+    position: absolute;
+    top: 50px;
+    right: 10%;
+}
+
+.container a{
+    color: rgb(166, 169, 171);
+    text-decoration: none;
+}
+
+.box1 ul li {
+    display: inline;
+}
+
+.box1 ul li a{
+    text-decoration: none;
+    color: rgb(110, 91, 72) ;
+    margin: 12px;
+}
+
+.box1 ul li:first-child a{
+    text-decoration: underline;
+}
+
+.box1 ul li a:hover{
+    text-decoration: underline;
+}
+
+.box1{
+    position: relative;
+}
+
+.box1 ul {
+    position: absolute;
+    top: 100px;
+    right: 32%;
+}
+
+#search{
+    position: absolute;
+    top: 100px;
+    right: 10%;
+    color: rgb(110, 91, 72);
+    font-weight: lighter;
+}
+
+.box2{
+    position: relative;
+}
+.box2 img{
+    position: absolute;
+    top: 160px;
+    right: 50%;
+}
+
+#firstp{
+    position:absolute;
+    top: 400px;
+    right: 26%;
+    font-size: 60px;
+    color: rgb(110, 91, 72) ;
+    font-weight: bold;
+}
+
+#secondp{
+
+     position:absolute;
+    top: 450px;
+    right: 12%;
+    font-size: 60px;
+    color: rgb(110, 91, 72) ;
+      font-weight: bold;
+}
+
+#thirdp{
+    position: absolute;
+    top: 580px;
+    right: 44%;
+    background-color: rgb(110, 91, 72);
+    color: white;
+    padding: 10px;
+    font-size: 17px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#timg{
+    position: absolute;
+    top: 400px;
+    right: 20%;
+ }
+
+ #lastp{
+    position:absolute;
+    top: 800px ;
+    right: 26%;
+    font-size: 50px;
+    color: rgb(117, 100, 82) ;
+ }
+
+ .maincontainer{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+ }
+ .box{
+    position: absolute;
+    top: 950px;
+    left: 7%;
+    width: 350px;
+ }
+
+ .box p{
+    text-align: center;
+    color: rgb(166, 169, 171) ;
+ }
+
+ .box h2{
+    text-align: center;
+    margin: 4px;
+    font-size: 30px;
+    color: rgb(110, 91, 72) ;
+ }
+
+ .box img{
+    width: 300px;
+    height: 200px;
+ }
+
+ #linepic{
+    position: absolute;
+    top: 1500px;
+ }
+
+ #box2{
+    position: absolute;
+    left: 42%;
+ }
+
+ #box3{
+    position: absolute;
+    left: 75%;
+ }
+
+ #mlastp{
+    position: absolute;
+    top: 1350px;
+    right: 37%;
+    color: white;
+    background-color: rgb(110, 91, 72) ;
+    padding: 10px;
+ }
+
+ #dot{
+    position: absolute;
+    top: 1600px;
+    right: 42%;
+ }
+
+ .newcontainer{
+    position: relative;
+ }
+
+ .newcontainer p{
+    position: absolute;
+    top: 1650px;
+    font-size: 50px;
+    right: 25%;
+    color: rgb(117, 100, 82);
+ }
+
+ #newimg{
+    position: absolute;
+    top: 1800px;
+    left: 5%;
+ }
+
+ #newp{
+    position: absolute;
+    top: 1870px;
+    right: 6%;
+    font-size: 22px;
+    width: 540px;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+ }
+
+ #nimg{
+    position: absolute;
+    top: 1980px ;
+    right: 45%;
+ }
+
+ #span1{
+    position: absolute;
+    top: 1980px;
+    right: 10%;
+    width: 400px;
+    color: rgb(166, 169, 171);
+ }
+
+ #nlimg{
+
+    position: absolute;
+    top: 2050px ;
+    right: 45%;
+ }
+ #span2{
+     position: absolute;
+    top: 2050px;
+    right: 10%;
+    width: 400px;
+    color: rgb(166, 169, 171);
+ }
+
+ #readp{
+    position: absolute;
+    top: 2100px;
+    right: 40%;
+    color: rgb(117, 100, 82);
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 20px;
+ }
+
+ #sign{
+    position: absolute;
+    top: 2100px;
+    right: 38%;
+    color: rgb(117, 100, 82);
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 22px;
+    
+ }
+
+ #readp:hover{
+    text-decoration: underline;
+ }
+
+ .secondlast{
+    position: relative;
+ }
+ #backimg{
+    position: absolute;
+    top: 2370px;
+ }
+ #girl{
+    position: absolute;
+    top: 2500px;
+    right: 47%;
+    border-radius: 300px; 
+ }
+
+ .secondlast p{
+    position: absolute;
+    top: 2650px;
+    width:800px;
+    text-align: center;
+    color: rgb(117, 100, 82);
+    right: 20%;
+    font-size: 22px;
+     font-family: 'Playfair Display', serif;
+    font-style: italic;
+ }
+
+ #name{
+    position: absolute;
+    top: 2800px;
+    color: rgb(117, 100, 82);
+    font-family:  'Georgia', 'Times New Roman', serif;
+ }
+
+ .boxes{
+    position: absolute;
+    top: 2860px ;
+    width: 13px;
+    height: 13px;
+    right: 50%;
+    border-color: black;
+    background-color: rgb(178, 185, 192) ;
+    border-radius: 50%;
+ }
+
+ #boxa{
+    right: 50%;
+ }
+
+ #boxb{
+    right: 52%;
+ }
+
+ .boxes:hover{
+    background-color: rgb(166, 169, 171);
+    cursor: pointer;
+ }
+
+ .lastbox{
+    position: relative;
+ }
+ #firstspan{
+    position: absolute;
+    top: 3050px;
+    color: rgb(117, 100, 82);
+    font-size: 40px;
+ }
+
+ #secondspan{
+    position: absolute;
+    top: 3050px ;
+    right: 6%;
+    background-color: rgb(117, 100, 82);
+    color: white;
+    padding: 10px;
+ }
+
+ .finalbox img{
+    position: absolute;
+    top: 3200px;
+    width: 100%;
+    height: 120px;
+ }
+
+ .finalbox p{
+    position: absolute;
+    top: 3230px;
+    left: 2%;
+    color: rgb(117, 100, 82);
+ }
+
+ .finalbox ul{
+    position: absolute;
+    top: 3230px;
+    right: 2%;
+ }
+
+ .finalbox ul li{
+    display: inline;
+ }
+ .finalbox ul li a{
+    color: grey;
+    text-decoration: none;
+    margin: 10px;
+ }
+
+  .finalbox ul li a:hover{
+    color: white;
+    text-decoration: underline;
+  }
+
+ 
+
+ 
